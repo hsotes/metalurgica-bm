@@ -1,0 +1,11 @@
+En el modelo de una nave, el panel sándwich suele aparecer solo como carga. En la nave construida está fijado a las correas con autoperforantes y toma corte, se lo cuente o no.
+
+Las recomendaciones europeas para panel sándwich permiten contarlo para estabilizar correas frente al pandeo, pero excluyen de forma expresa el viento y el sismo. Y con fijación oculta, no aporta restricción lateral.
+
+Ensayos de la Universidad Técnica de Cluj-Napoca muestran el otro lado: en una nave de 6 x 9 m, el panel redujo el desplazamiento del pórtico de 10,2 a 4,3 mm. Si rigidiza, atrae carga. Con un arriostramiento flexible, esa carga llega a los autoperforantes del panel, que son su punto débil.
+
+Escribimos sobre cuándo el panel sándwich colabora como diafragma y por qué no contarlo también tiene consecuencias.
+
+Leelo acá: https://www.metalurgicabotomariani.com.ar/blog/panel-sandwich-en-el-modelo-estructural-cuando-colabora-como-diafragma/
+
+#EstructuraMetalica #NavesIndustriales #PanelSandwich #Ingenieria #Construccion

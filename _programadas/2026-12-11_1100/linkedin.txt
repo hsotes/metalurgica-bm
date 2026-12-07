@@ -1,0 +1,11 @@
+"Estructura categoría de riesgo IV." La línea aparece en algunas especificaciones de shelters y suele leerse como un viento más fuerte.
+
+En el CIRSOC 102, la categoría III y la IV tienen el mismo factor de importancia: 1,15. Para el viento, se calculan igual.
+
+La diferencia está en el sismo. El INPRES-CIRSOC 103 define al grupo Ao como las construcciones cuyas estructuras, instalaciones, equipamientos y accesibilidad deben mantenerse en funcionamiento después del terremoto. Factor 1,5 para la estructura y también para racks, tableros y equipos. Y en zona 0, como el AMBA, rige el reglamento completo.
+
+Escribimos sobre lo que la categoría IV le exige de verdad a un shelter: que siga funcionando, no solo que quede en pie.
+
+Leelo acá: https://www.metalurgicabotomariani.com.ar/blog/categoria-de-riesgo-iv-que-le-exige-a-un-shelter/
+
+#Shelters #InfraestructuraCritica #IngenieriaEstructural #Telecomunicaciones #Energia

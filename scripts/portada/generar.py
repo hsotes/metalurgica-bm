@@ -64,6 +64,21 @@ APUNTES = {
             u"Falla el invierno en que nieva como dicen los registros.",
             u"en alta cordillera, el valor de la norma es un piso, no un dato.",
         ]),
+    "e-house-en-planta-siderurgica-polvo-conductivo": (
+        "TBEX-APU-020", SHELTERS, [
+            u"la norma verifica la protección con talco, un polvo que no conduce.",
+            u"La sala no falla el día en que entra el polvo.",
+        ]),
+    "panel-sandwich-en-el-modelo-estructural-cuando-colabora-como-diafragma": (
+        "ARQ-APU-017", SISTEMAS, [
+            u"La pregunta no es si colabora.",
+            u"El límite del cerramiento se superaba, y el pórtico no tenía ningún problema.",
+        ]),
+    "categoria-de-riesgo-iv-que-le-exige-a-un-shelter": (
+        "TBEX-APU-021", SHELTERS, [
+            u"Lo que cambia es todo lo demás.",
+            u"Lo hace adentro, en lo que nadie ancló.",
+        ]),
     "marquesinas-metalicas-en-voladizo-el-viento-que-levanta": (
         "ARQ-APU-016", PARRILLAS, [
             u"Un cable o una barra delgada no resisten compresión.",

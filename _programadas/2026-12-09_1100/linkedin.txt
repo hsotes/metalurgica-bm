@@ -1,0 +1,11 @@
+En una acería, el polvo que flota en el aire conduce la electricidad. Hierro, carbono, zinc, manganeso: partículas de hasta 0,3 micrones que se depositan sobre aisladores y barras hasta que la aislación cede.
+
+La respuesta habitual es pedir un grado IP alto. Pero el ensayo de polvo del grado IP se hace con talco, que no conduce. Y una sala eléctrica tiene puertas, cables y renovación de aire que ningún ensayo contempla.
+
+Lo que protege los tableros es la presión positiva que la sala logra sostener. Un estudio del NIOSH midió entre 2,5 y 5 pascales en una sala de control presurizada. Cinco pascales equilibran un viento de apenas 10 km/h.
+
+Escribimos sobre el E-House en una planta siderúrgica y por qué la presión que sostiene se decide en la envolvente, no en el equipo de aire.
+
+Leelo acá: https://www.metalurgicabotomariani.com.ar/blog/e-house-en-planta-siderurgica-polvo-conductivo/
+
+#Siderurgia #EHouse #Shelters #InfraestructuraCritica #Ingenieria

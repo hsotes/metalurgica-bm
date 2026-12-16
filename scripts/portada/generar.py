@@ -69,6 +69,16 @@ APUNTES = {
             u"Prueba que no fue exigido.",
             u"Es más barato, mientras el viento lo permita.",
         ]),
+    "hartford-1978-la-estructura-espacial-y-el-pandeo-que-el-modelo-no-vio": (
+        "ARQ-APU-019", SISTEMAS, [
+            u"Lo que estaba mal era el modelo que se le había dado al programa",
+            u"Es la estructura diciendo que no es la que se calculó.",
+        ]),
+    "boise-2024-la-estabilidad-de-una-nave-durante-el-montaje": (
+        "ARQ-APU-020", SISTEMAS, [
+            u"Un pórtico colgado de la grúa no está montado",
+            u"la estructura no es estable en el estado en que está.",
+        ]),
     "e-house-en-planta-siderurgica-polvo-conductivo": (
         "TBEX-APU-020", SHELTERS, [
             u"la norma verifica la protección con talco, un polvo que no conduce.",

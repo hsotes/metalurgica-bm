@@ -1,0 +1,11 @@
+Una estructura espacial de 91 por 110 metros sobre cuatro apoyos. Se cayó de madrugada en 1978, con una carga de nieve del orden de la mitad de la de diseño, seis horas después de un partido con 5.000 espectadores.
+
+La investigación encontró que los esfuerzos que calculó el programa eran correctos. Lo que estaba mal era el modelo: los cordones comprimidos estaban arriostrados cada 9,14 m y no cada 4,57 m como se había supuesto, y las diagonales llegaban por debajo del cordón, con excentricidad. La resistencia al pandeo quedó reducida en un 75 %.
+
+El techo avisó: después del izado, la flecha medida fue el doble de la calculada. Se atribuyó a las simplificaciones del cálculo.
+
+Una estructura liviana ahorra peso porque cada barra trabaja cerca de su capacidad. Por eso depende tanto de que la unión que se fabrica sea la que se modeló.
+
+Leelo acá: https://www.metalurgicabotomariani.com.ar/blog/hartford-1978-la-estructura-espacial-y-el-pandeo-que-el-modelo-no-vio/
+
+#EstructuraMetalica #IngenieriaEstructural #EstructurasEspaciales #Pandeo #Construccion

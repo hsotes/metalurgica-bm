@@ -64,6 +64,11 @@ APUNTES = {
             u"Falla el invierno en que nieva como dicen los registros.",
             u"en alta cordillera, el valor de la norma es un piso, no un dato.",
         ]),
+    "el-techo-que-no-se-cae-lo-que-calcula-la-norma": (
+        "ARQ-APU-018", SISTEMAS, [
+            u"Prueba que no fue exigido.",
+            u"Es más barato, mientras el viento lo permita.",
+        ]),
     "e-house-en-planta-siderurgica-polvo-conductivo": (
         "TBEX-APU-020", SHELTERS, [
             u"la norma verifica la protección con talco, un polvo que no conduce.",
